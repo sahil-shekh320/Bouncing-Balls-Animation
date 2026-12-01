@@ -1,0 +1,124 @@
+#box{
+    height: 80vh;
+    width: 600px;
+    border: 2px solid black;
+
+    display: flex;
+    justify-content: center;
+
+   
+
+}
+
+#bool{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+
+    border-radius: 50%;
+
+    background-color: brown;
+
+     animation-name: bool;
+    animation-duration: 3s;
+    position: relative;
+
+    animation-iteration-count: infinite;
+    
+}
+
+
+#bool2{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+
+    border-radius: 50%;
+
+    background-color: rgb(13, 153, 76);
+
+     animation-name: bool2;
+    animation-duration: 4s;
+    position: relative;
+
+    animation-iteration-count: infinite;
+    
+}
+
+
+#bool3{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+
+    border-radius: 50%;
+
+    background-color: rgb(106, 13, 171);
+
+     animation-name: bool3;
+    animation-duration: 5s;
+    position: relative;
+
+    animation-iteration-count: infinite;
+    
+}
+
+@keyframes bool{
+    0%{
+        top: 0px;
+        animation-timing-function: ease-in;
+    }
+    50%{
+        top:60vh ;
+        transform: rotate(360deg);
+        animation-timing-function: ease-out;
+    }
+    100%{
+        top: 0px;
+        transform: rotate(-360deg)
+    }
+}
+
+
+
+@keyframes bool2{
+    0%{
+        top: 0px;
+        animation-timing-function: ease-in;
+    }
+    50%{
+        top:60vh ;
+        transform: rotate(360deg);
+        animation-timing-function: ease-out;
+    }
+    100%{
+        top: 0px;
+        transform: rotate(-360deg)
+    }
+}
+
+
+@keyframes bool3{
+    0%{
+        top: 0px;
+        animation-timing-function: ease-in;
+    }
+    50%{
+        top:60vh ;
+        transform: rotate(360deg);
+        animation-timing-function: ease-out;
+    }
+    100%{
+        top: 0px;
+        transform: rotate(-360deg)
+    }
+}
+
+
+
+
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
